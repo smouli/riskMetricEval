@@ -1,0 +1,35 @@
+Financial Due Diligence Report
+Company: Example Corp
+Date: 2024
+
+FINANCIAL METRICS:
+- Revenue from top 5 clients: 45%
+- Client Attrition Rate: 8%
+- Average Contract Duration: 2.5 years
+
+SERVICE DELIVERY:
+- SLA Compliance Rate: 92%
+- Project Delay Rate: 15%
+- Customer Satisfaction Score: 4.2/5
+
+TALENT MANAGEMENT:
+- Annual Attrition Rate: 18%
+- Skill Gap Index: 8%
+- Training Investment: $1,500 per employee
+
+DATA SECURITY:
+- Security Certifications: All current (ISO 27001, SOC 2)
+- Data Breach History: 1 incident in past 3 years
+- Security Audit Frequency: Quarterly
+
+FINANCIAL STABILITY:
+- DSO (Days Sales Outstanding): 55 days
+- Contract Renewal Rate: 78%
+- Debt-to-Equity Ratio: 0.8
+- Adjusted EBITDA: $8M
+- EBITDA Margin: 15%
+
+REGULATORY COMPLIANCE:
+- GDPR Compliance: Full compliance
+- Audit Findings: 2 critical issues found
+
